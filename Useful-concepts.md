@@ -7,7 +7,7 @@
 
 **Feature vector:** or datapoint, can be thought of as a string or numbers and each describe a feature.
 
-**Feature vector:**
+**ICA:** Independent Component Analysis
 
 **PCA Principal Component Analyisis:**  Statistical procedure that uses an orthogonal transformation to convert a set of observations of possibly correlated variables into a set of values of linearly uncorrelated variables
 
