@@ -2,3 +2,5 @@
 
 **Feature:** Making a reference to a certain characteristic of a certain data point. It is some metadata that we will use for our analysis.
 
+**Mixed membership model:** A grouping method where a certain data point can belong to several groups.
+
