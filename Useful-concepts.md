@@ -1,3 +1,6 @@
+
+**Featurized data:** Whenaell the features of all our datapints are put in a matrix form
+
 **PCA Principal Component Analyisis:**  Statistical procedure that uses an orthogonal transformation to convert a set of observations of possibly correlated variables into a set of values of linearly uncorrelated variables
 
 **Feature:** Making a reference to a certain characteristic of a certain data point. It is some data that we will use for our analysis.
