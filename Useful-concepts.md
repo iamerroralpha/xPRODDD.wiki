@@ -8,3 +8,5 @@
 
 
 **Similarity:** A similarity measure or similarity function is a real-valued function that quantifies the similarity between two objects
+
+**Clustering:** Grouping data according to similarity.
