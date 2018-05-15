@@ -13,3 +13,6 @@
 **Similarity:** A similarity measure or similarity function is a real-valued function that quantifies the similarity between two objects
 
 **Clustering:** Grouping data according to similarity.
+
+
+**Feature allocation:** A structure where all our datapoints can belong to multiple groups, that are defined by their features.
