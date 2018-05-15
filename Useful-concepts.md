@@ -4,3 +4,4 @@
 
 **Mixed membership model:** A grouping method where a certain data point can belong to several groups.
 
+**Latent Dirichlet Allocation:** is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar
