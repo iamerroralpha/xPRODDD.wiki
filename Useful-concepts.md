@@ -1,6 +1,8 @@
 
 **Featurized data:** When all the features of all our datapints are put in a matrix form
 
+**Coherence matrix:**  maximum absolute value of the cross-correlations between the columns of A.
+
 **Feature vector:** or datapoint, can be thought of as a string or numbers and each describe a feature.
 
 **Feature vector:**
