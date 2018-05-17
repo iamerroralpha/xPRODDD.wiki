@@ -1,4 +1,4 @@
-# Introduction
+### Introduction
 
 Regression, prediction, and other tools are very useful to be applied in machine learning for casual inference.
 
