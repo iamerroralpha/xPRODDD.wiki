@@ -1,3 +1,5 @@
+# Introduction
+
 Regression, prediction, and other tools are very useful to be applied in machine learning for casual inference.
 
 **Regression analysis** is  about discovering correlations between the _outcome _**Y** and the _regression or features_ **X** 
