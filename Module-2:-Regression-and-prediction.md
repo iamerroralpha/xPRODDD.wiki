@@ -31,5 +31,3 @@ A good way to measure the quality of our predictions is to split our dat in two 
 1. Group number one wil be the  **training sample**. This is the data we will use to estimate or train our prediction rules.
 
 1. The second group will be the **valiation sample**. We will use the other part of the data to evaluate the predictive performance of our model.
-
-1. 
